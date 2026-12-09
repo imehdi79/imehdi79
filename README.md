@@ -4,7 +4,7 @@ Senior full-stack engineer (6+ years, TypeScript). I build business software whe
 
 ### Featured projects
 
-- **[inventory-booking-engines](https://github.com/imehdi79/inventory-booking-engines)**: an ERP inventory engine and a hotel booking engine in one TypeScript monorepo. PostgreSQL row-level security, row locks in a fixed order, idempotency keys and a transactional outbox, backed by 266 tests and k6 contention runs. Live demos: [inventory](https://inventory-engine.pages.dev) · [booking](https://booking-engine-xj6.pages.dev)
+- **[inventory-booking-engines](https://github.com/imehdi79/inventory-booking-engines)**: an ERP inventory engine and a hotel booking engine in one TypeScript monorepo. PostgreSQL row-level security, row locks in a fixed order, idempotency keys and a transactional outbox, backed by 266 tests and k6 contention runs. Live demos: [inventory](https://inventory.mehdify.com) · [booking](https://booking.mehdify.com)
 - **[flow-ledger](https://github.com/imehdi79/flow-ledger)**: a multi-tenant, append-only financial ledger with row-level security, idempotent writes and a tamper-evident export.
 - **[rate-guard](https://github.com/imehdi79/rate-guard)**: a multi-tenant rate-limiting gateway with an atomic Redis sliding window (Lua) and an audit trail.
 - **[editor-backend](https://github.com/imehdi79/editor-backend)**: the NestJS + Prisma API behind Construct Editor, a browser-based 2D/3D floor-plan editor ([live](https://editor-v2.mehdify.com)).
