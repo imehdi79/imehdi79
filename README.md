@@ -13,4 +13,4 @@ Client work: [fliesen-aman.de](https://fliesen-aman.de) (website and infrastruct
 
 **Stack:** TypeScript, Node.js, NestJS, Next.js, React, PostgreSQL, Drizzle, Prisma, Redis, Docker, Traefik, Turborepo
 
-[Portfolio](https://imehdi79.github.io) · [LinkedIn](https://www.linkedin.com/in/imehd-i79/)
+[Portfolio](https://mehdify.com) · [LinkedIn](https://www.linkedin.com/in/imehd-i79/)
