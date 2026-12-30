@@ -17,10 +17,10 @@ The dots above are a real run of the race demo in the [inventory engine](https:/
 
 ## Demos
 
-<a href="https://mehdify.com/energy-telemetry-pipeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/energy-dark.webp"><img src="assets/energy-light.webp" width="340" alt="Energy telemetry: a dashboard for simulated heat pumps, solar inverters and meters"></picture></a>
-<a href="https://mehdify.com/near-miss/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/near-miss-dark.webp"><img src="assets/near-miss-light.webp" width="340" alt="Near miss: a coding task for AI agents that comes with ten wrong fixes"></picture></a>
-<a href="https://mehdify.com/vehicle-clearance/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vehicle-clearance-dark.webp"><img src="assets/vehicle-clearance-light.webp" width="340" alt="Vehicle clearance: trucks and cars on their way through customs, in Persian"></picture></a>
-<a href="https://mehdify.com/silver-stock/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/silver-stock-dark.webp"><img src="assets/silver-stock-light.webp" width="340" alt="Silver stock: stock and pricing for a silver gallery, in Persian"></picture></a>
+<a href="https://mehdify.com/energy-telemetry-pipeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/energy-dark.webp"><img src="assets/energy-light.webp" width="418" alt="Energy telemetry: a dashboard for simulated heat pumps, solar inverters and meters"></picture></a>
+<a href="https://mehdify.com/near-miss/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/near-miss-dark.webp"><img src="assets/near-miss-light.webp" width="418" alt="Near miss: a coding task for AI agents that comes with ten wrong fixes"></picture></a>
+<a href="https://mehdify.com/vehicle-clearance/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vehicle-clearance-dark.webp"><img src="assets/vehicle-clearance-light.webp" width="418" alt="Vehicle clearance: trucks and cars on their way through customs, in Persian"></picture></a>
+<a href="https://mehdify.com/silver-stock/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/silver-stock-dark.webp"><img src="assets/silver-stock-light.webp" width="418" alt="Silver stock: stock and pricing for a silver gallery, in Persian"></picture></a>
 
 Apart from Near miss, these run on made-up data. The last two are in Persian.
 
